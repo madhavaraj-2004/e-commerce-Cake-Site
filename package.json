@@ -1,0 +1,15 @@
+{
+  "name": "bakernest-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BakerNest - Progressive Web Application (PWA) with Agentic AI Customizer",
+  "scripts": {
+    "dev": "npm run dev:client",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "start:server": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "install:server": "npm --prefix server install",
+    "install:client": "npm --prefix client install"
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#FF85A1"/>
+  <!-- Cake Base -->
+  <path d="M120 330 C120 310, 392 310, 392 330 L392 410 C392 440, 120 440, 120 410 Z" fill="#FFF8E7" stroke="#4A2E2B" stroke-width="12"/>
+  <!-- Middle Tier -->
+  <path d="M156 240 C156 220, 356 220, 356 240 L356 315 C356 335, 156 335, 156 315 Z" fill="#FFF0F5" stroke="#4A2E2B" stroke-width="12"/>
+  <!-- Top Tier -->
+  <path d="M196 160 C196 145, 316 145, 316 160 L316 225 C316 240, 196 240, 196 225 Z" fill="#FFF8E7" stroke="#4A2E2B" stroke-width="12"/>
+  <!-- Frosting Drips -->
+  <path d="M196 170 Q210 195 224 170 Q238 200 256 175 Q274 200 288 170 Q302 195 316 170" fill="none" stroke="#FF85A1" stroke-width="10" stroke-linecap="round"/>
+  <!-- Strawberry on top -->
+  <path d="M256 95 C236 95, 230 125, 256 145 C282 125, 276 95, 256 95 Z" fill="#E63946"/>
+  <!-- Mint Leaf -->
+  <path d="M256 95 C250 80, 240 75, 235 78 C232 85, 245 92, 256 95 Z" fill="#B8E0D2"/>
+  <circle cx="248" cy="115" r="2.5" fill="#FFF8E7"/>
+  <circle cx="260" cy="120" r="2.5" fill="#FFF8E7"/>
+  <circle cx="254" cy="130" r="2.5" fill="#FFF8E7"/>
+  <!-- Sparkles -->
+  <path d="M110 160 L120 170 L110 180 L100 170 Z" fill="#FFD166"/>
+  <path d="M400 210 L412 222 L400 234 L388 222 Z" fill="#B8E0D2"/>
+</svg>

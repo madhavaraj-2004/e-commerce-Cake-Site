@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="48" fill="#FF85A1"/>
+  <!-- Cake Base -->
+  <path d="M45 125 C45 117, 147 117, 147 125 L147 155 C147 165, 45 165, 45 155 Z" fill="#FFF8E7" stroke="#4A2E2B" stroke-width="5"/>
+  <!-- Middle Tier -->
+  <path d="M58 92 C58 85, 134 85, 134 92 L134 120 C134 128, 58 128, 58 120 Z" fill="#FFF0F5" stroke="#4A2E2B" stroke-width="5"/>
+  <!-- Top Tier -->
+  <path d="M74 62 C74 56, 118 56, 118 62 L118 86 C118 92, 74 92, 74 86 Z" fill="#FFF8E7" stroke="#4A2E2B" stroke-width="5"/>
+  <!-- Strawberry -->
+  <path d="M96 38 C88 38, 86 50, 96 58 C106 50, 104 38, 96 38 Z" fill="#E63946"/>
+  <path d="M96 38 C94 32, 90 30, 88 31 C87 34, 92 37, 96 38 Z" fill="#B8E0D2"/>
+</svg>

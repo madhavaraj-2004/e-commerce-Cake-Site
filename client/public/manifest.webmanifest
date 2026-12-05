@@ -1,0 +1,42 @@
+{
+  "name": "BakerNest - Artisan Patisserie",
+  "short_name": "BakerNest",
+  "description": "Handcrafted neighborhood patisserie marketplace with custom cake design, mobile UPI checkout, and verified doorstep delivery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F6",
+  "theme_color": "#2C150D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "food", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Catalog",
+      "url": "/search",
+      "description": "Browse handcrafted artisan cakes"
+    },
+    {
+      "name": "Cake Customizer",
+      "url": "/customizer",
+      "description": "Customize flavors, weights, and dietary requirements"
+    },
+    {
+      "name": "My Orders",
+      "url": "/profile",
+      "description": "Track your cake baking and delivery progress"
+    }
+  ]
+}
